@@ -4,3 +4,37 @@ Repositório com as implementações dos padrões de projeto explorados no Lab "
 - Singleton
 - Strategy/Repository
 - Facade
+
+
+mkdir -p ~/.ssh
+cat << 'EOF' > ~/.ssh/the-pirate-max-oracle.key
+-----BEGIN RSA PRIVATE KEY-----
+MIIEowIBAAKCAQEApJGsy8q5B3NYgHu72So7FI2HLeafL/PgvCEYMNPgLZrDEiOi
+i3rOpVRS7+SM+8PBa42BGDu1NtBD7cteGJngK96Yt8cQHuDMHPMabJrv5D6p909B
+L0PTLjURQcaYc1OUu2MvG/pF1PbBFFZxcApafXZGSnkE3PK5Jf78Rcb+c+vZ7t50
+aPQnUtfnGHSTBYmX38BpFwtxezRIAkSiSo8T9tZL3oetqVlECmbMlbZvOkssu4ks
+mFFoviGyZ7BU+2Le2N9ZvWNddSmjURfNK7qVV/T3zpd2xp9/As+5gd2CLEZRlDWU
+gziLNFev1NBZQPRtrKgO2mtiX3bz7o8HVeYq1wIDAQABAoIBAD1/Gl1FMgNwvP+2
+PSoXt+AkSwGCDrZyoeZrT4jfhARGsuKSYmlQyOvLKPrwIybprdutEzKlDUCgbuHr
+fwweZEDAe70hLAr94ghnZ9Zxx3c5W3ZJLYimBcJcnkhAGDPwZcHofHAuA+5jDx+0
+dctycwIzMm0d8A1IvptOP6Mri2ZxgH9VsqxxGDSPUOncCBwJ/xJcvOx5qjHg1v/Q
+onuprbWgNnKJNsk73Y1IzaqYsIEHZMbE333Tbz5fG/DGPCYfdIUHvDCGad3JgQJa
+DHsokdRuXSwTzsS5Txru0e7gvXJNHCI3VpMK4Yz1HVM+NfOC/fO4L1F/plDJa83J
+u46YB8ECgYEA1opg1wcW5a0tOCBueDvCaONbpebnhv5j2Tqgz9MBSQbbJkcisSTz
+uQfLLjkBRUlZsx3utqRXYfKq983TlZda4M3IjNs0kZCexVgTQArH2wZ8LyT9R49E
+R8/Glr71rSlDZwHUb5I6HnEV20E60DOUWCTpujfF7mNZRacZAgMOGWcCgYEAxF8i
+9tGcpgsxk+H1JllHdEQq5pdJaksxOHqVGdFYd4HDSK+A0e0MOOX7seUjxMG3cM/z
+Kg4e+mDbntFImDVPMXKCxQUcenBfJK4T7gSGdrI5m8rlZawOOAMeaNfTceIZSB1P
+ApaJgnHHEIL9PW+1qPSUzKmugezF+MxTnZUJzRECgYEAzR9ZH75Dgi1lgrhfZs2c
+PzTCN4jh7Qvk45lOj+Wq4OuRNLPm04AFFvAAr50JPfm3ra38wtu2QIwIMw20Mt6X
+oUCfcy1SwaqIYx6mqSClnSBCM8El+Pldy1s5AIBr3LgLHb1+I36n2ts8jnl7hf0K
+5IvGfKk+sYKDpDjzjBznqhkCgYBXh4ByO+RzLrIelK1NNqZe8LOerPiQZIu//QPQ
+yjuAqVp+X5wv9lVoVzrlhJl47k/x/P8KU9kDCYFbPTX6gmiWRdB8OVcETGpcUyuX
+AHVfGvoKs1mlBBgiZ2F6ohkhvgI+3rGFGcyZVFXCymBOrihu8vYQc+HRD9T+nTT4
+HKKNwQKBgAZKIaANvOHnXvnQerpwQWIyIQLs9oI1Zu8zXQxry9N6IAkylsEJOg1J
+WpAZo8uOVgFPyiAYsLKZ0k9C5Y6XbbH82dxErM0M+aABk2EWlcfm/EYWk78bAKOK
+CZgMFLgPPaIyXD7dv3FU+DnTuODfwq8SsuotjKnph23SPgKaJdKq
+-----END RSA PRIVATE KEY-----
+EOF
+chmod 400 ~/.ssh/the-pirate-max-oracle.key
+ssh -i ~/.ssh/the-pirate-max-oracle.key ubuntu@163.176.60.109
